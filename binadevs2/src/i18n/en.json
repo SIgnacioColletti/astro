@@ -1,0 +1,299 @@
+{
+  "pageTitle": "Web Development Argentina | Professional Websites | Binadevs",
+  "pageDesc": "Professional full stack web development in Argentina. Landing pages, corporate websites and online stores. Responsive design, SEO included. Free quote ☎ 341-324-5783",
+
+  "promoHighlight": "🎉 LIMITED OFFER!",
+  "promoMessage": "<strong>35% OFF</strong> on the first 5 websites sold",
+  "promoCounter": "Remaining:",
+  "promoSlots": "3/5",
+  "promoPlaces": "spots",
+  "promoCta": "Grab it now!",
+  "promoCerrar": "Close banner",
+
+  "navServices": "Services",
+  "navProjects": "Projects",
+  "navProcess": "Process",
+  "navFaq": "FAQ",
+  "navCta": "Free quote",
+
+  "heroBadge": "🚀 Web development | Argentina",
+  "heroTitle": "Web development in Argentina:",
+  "heroTitleGradient": "the website your business needs.",
+  "heroSubtitle": "No hassle, no delays. Professional, fast websites ready to grow. From Argentina to the world.",
+  "heroCta1": "Get your free quote",
+  "heroCta2": "Chat on WhatsApp",
+  "heroStat1Value": "7",
+  "heroStat1Label": "Delivery days",
+  "heroStat2Value": "100",
+  "heroStat2Label": "AI Optimized",
+  "heroStat3Value": "24",
+  "heroStat3Label": "Support",
+
+  "whyTag": "Why choose us?",
+  "whyTitle": "Why a website with",
+  "whyTitleBrand": "Binadevs",
+  "whyDesc": "We boost your business with simple, fast and professional technology. We work with companies, professionals and entrepreneurs across Argentina.",
+  "benefit1Title": "Professional presence",
+  "benefit1Desc": "Stand out from your competition in Argentina. Professional designs that build trust and set you apart. First impression = more clients.",
+  "benefit2Title": "More potential clients",
+  "benefit2Desc": "More inquiries, more sales. Optimized forms, integrated WhatsApp, and pages designed to convert visitors into customers.",
+  "benefit3Title": "100% Responsive",
+  "benefit3Desc": "Your site will look perfect on phones, tablets, and computers.",
+  "benefit4Title": "Ultra-fast loading",
+  "benefit4Desc": "Performance optimization for a better experience and Google ranking.",
+  "benefit5Title": "Personalized attention across Argentina",
+  "benefit5Desc": "We work with clients from all over the country. Video call meetings, same time zone, we understand the Argentine market.",
+  "benefit6Title": "Ongoing support",
+  "benefit6Desc": "Guidance and technical support whenever you need it.",
+
+  "servicesTag": "Our services",
+  "servicesTitle": "Digital solutions for",
+  "servicesTitleGradient": "every need",
+  "servicesDesc": "Professional web development in Argentina. From effective landing pages to complete platforms, we tailor every project to your business needs.",
+
+  "service1Title": "Essential Landing Page",
+  "service1Sub": "Professional web presence for your business",
+  "service1Delivery": "⏱️ Delivery: 7 business days",
+  "service1Feats": [
+    "Custom professional design",
+    "2–5 optimized sections",
+    "100% responsive (mobile + desktop)",
+    "Functional contact form",
+    "Integrated WhatsApp button",
+    "SSL certificate (https)",
+    "Speed optimization",
+    "Basic SEO configured"
+  ],
+  "service1Ideal": "💡 <strong>Ideal for:</strong> Argentine professionals (lawyers, accountants, architects), entrepreneurs who need digital presence NOW.",
+
+  "service2Title": "Professional Website",
+  "service2Sub": "Complete solution for established businesses",
+  "service2Delivery": "⏱️ Delivery: 10–12 business days",
+  "service2Feats": [
+    "Everything in Essential +",
+    "Up to 8 custom sections",
+    "Optimized image gallery",
+    "Google Analytics integrated",
+    "Social media integration",
+    "Embedded Google Maps",
+    "2 revision rounds included",
+    "Advanced on-page SEO"
+  ],
+  "service2Ideal": "💡 <strong>Ideal for:</strong> Restaurants, gyms, beauty salons, professional studios, SMEs in Argentina",
+
+  "service3Title": "Full E-commerce",
+  "service3Sub": "Online store ready to sell",
+  "service3Delivery": "⏱️ Delivery: 15–20 business days",
+  "service3Feats": [
+    "Everything in Professional +",
+    "Functional shopping cart",
+    "Product admin panel",
+    "Inventory management",
+    "Shipping system",
+    "Discount coupons",
+    "Customer & order system"
+  ],
+  "service3Ideal": "💡 <strong>Ideal for:</strong> Clothing stores, handcraft products, distributors, wholesalers",
+  "serviceCta": "Request a quote",
+
+  "extrasTag": "Additional services",
+  "extrasTitle": "Boost your",
+  "extrasTitleGradient": "digital presence",
+  "extrasDesc": "Add these services to any project to maximize your results",
+  "popularBadge": "Popular",
+  "extras": [
+    {
+      "title": "Hosting + Domain",
+      "desc": "Professional hosting and your own domain (.com or .com.ar)",
+      "popular": false
+    },
+    {
+      "title": "Maintenance Plan",
+      "desc": "Updates, backups and ongoing technical support",
+      "popular": true
+    },
+    {
+      "title": "Logo Design",
+      "desc": "Professional visual identity for your brand",
+      "popular": false
+    },
+    {
+      "title": "Professional Copywriting",
+      "desc": "SEO-optimized texts for conversions",
+      "popular": false
+    },
+    {
+      "title": "Advanced SEO",
+      "desc": "Google ranking and local keyword strategy",
+      "popular": true
+    },
+    {
+      "title": "Email Marketing",
+      "desc": "Automated campaigns and professional newsletters",
+      "popular": false
+    },
+    {
+      "title": "Google Analytics",
+      "desc": "Setup and metrics analysis",
+      "popular": false
+    },
+    {
+      "title": "Professional Photography",
+      "desc": "Photo session for your products or services",
+      "popular": false
+    },
+    {
+      "title": "Security & Backups",
+      "desc": "Full protection and automatic backups",
+      "popular": false
+    }
+  ],
+  "extraCtaText": "Need something more specific?",
+  "extraCtaLink": "Contact us",
+  "extraCtaEnd": "and we'll make it happen.",
+
+  "processTag": "How we work",
+  "processTitle": "Our",
+  "processTitleGradient": "process",
+  "processDesc": "A clear and transparent workflow so you always know what stage your project is at.",
+  "steps": [
+    {
+      "num": "01",
+      "title": "Initial meeting",
+      "desc": "We talk about your idea and define exactly what you need. Video call or in-person meeting depending on your location."
+    },
+    {
+      "num": "02",
+      "title": "Proposal & quote",
+      "desc": "We send you a detailed proposal with everything included, delivery times and final price."
+    },
+    {
+      "num": "03",
+      "title": "Design",
+      "desc": "We create the visual prototype so you can see how your website will look before we build it."
+    },
+    {
+      "num": "04",
+      "title": "Development",
+      "desc": "We build your site with modern, fast and secure technologies. We keep you informed."
+    },
+    {
+      "num": "05",
+      "title": "Review + adjustments",
+      "desc": "We review the result together and make the necessary adjustments until you are 100% satisfied."
+    },
+    {
+      "num": "06",
+      "title": "Launch & support",
+      "desc": "We upload your site to your domain and support you during its first days with included support."
+    }
+  ],
+
+  "portfolioTag": "Our work",
+  "portfolioTitle": "Our",
+  "portfolioTitleGradient": "portfolio",
+  "portfolioDesc": "Discover some of the web development projects we have done for clients",
+  "projects": [
+    {
+      "img": "/images/saborautentico.png",
+      "alt": "Landing page for café with reservation system in React",
+      "url": "https://mockup-gym-l7tw.vercel.app/",
+      "title": "Sabor Auténtico Café",
+      "desc": "Conversion-optimized landing page with integrated online reservation system."
+    },
+    {
+      "img": "/images/matafuegos.png",
+      "alt": "Website for fire extinguisher company with modern design",
+      "url": "https://matafuegosdarsoda.com/",
+      "title": "Matafuegos Dar Soda SRL",
+      "desc": "Institutional landing page with modern design and contact features."
+    },
+    {
+      "img": "/images/arquitecto.png",
+      "alt": "Portfolio website for architect optimized for SEO",
+      "url": "https://mockup-arquitecto.vercel.app/",
+      "title": "ArqModerna",
+      "desc": "Landing page for independent professional with project portfolio."
+    },
+    {
+      "img": "/images/gym.png",
+      "alt": "Responsive gym website with classes and schedules",
+      "url": "https://blocgym.vercel.app/",
+      "title": "Bloc Gym",
+      "desc": "Landing page for gym with class and schedule information."
+    }
+  ],
+  "projViewBtn": "View project",
+
+  "faqTag": "Frequently asked questions",
+  "faqTitle": "We answer your",
+  "faqTitleGradient": "questions",
+  "faqDesc": "Everything you need to know before starting your web project.",
+  "faqs": [
+    {
+      "q": "How long does it take for my website to be ready?",
+      "a": "It depends on the type of project. A landing page can be ready in 5–7 business days. A professional website in 2–3 weeks. An online store may take 3–4 weeks. We always give you an estimated date before we start."
+    },
+    {
+      "q": "Can I update the content myself?",
+      "a": "Yes! Depending on the type of website, we can implement an admin panel so you can change texts, images, and content without technical knowledge. We also offer training."
+    },
+    {
+      "q": "Will my website appear on Google?",
+      "a": "All our websites include basic SEO: optimized structure, loading speed, correct tags, and search engine configuration. If you need more advanced positioning, we can help with that too."
+    },
+    {
+      "q": "Do you build websites for any industry?",
+      "a": "Yes, we work with entrepreneurs, professionals, SMEs, and companies from all industries in Argentina: food & beverage, health, services, clothing, education, construction, and many more."
+    },
+    {
+      "q": "Do you offer monthly maintenance?",
+      "a": "Yes, we offer maintenance plans that include security updates, backups, minor content changes, and ongoing technical support. It's optional but recommended."
+    },
+    {
+      "q": "Do I need to have a domain and hosting?",
+      "a": "Not necessarily. We can advise you on choosing the best domain (.com or .com.ar) and contracting the right hosting. We can also use your current domain and hosting."
+    },
+    {
+      "q": "What if I need changes after delivery?",
+      "a": "We include a support period after delivery to make minor adjustments at no cost. If you need larger changes or new features, we'll give you a quote."
+    },
+    {
+      "q": "How does payment work?",
+      "a": "We typically work with 50% upfront to start the project and the remaining 50% at final delivery. We accept bank transfer and Mercado Pago."
+    },
+    {
+      "q": "What do I need to get started?",
+      "a": "You just need a clear idea of what you want to show: texts, photos of your products or services, a logo (if you have one), and any website references you like."
+    }
+  ],
+
+  "contactTitle": "Ready for your",
+  "contactTitleGradient": "next project",
+  "contactDesc": "Fill out the form and we'll respond in less than 1 hour with a personalized proposal",
+  "formNameLabel": "Your name",
+  "formNamePlaceholder": "E.g.: John Smith",
+  "formPhoneLabel": "WhatsApp",
+  "formPhonePlaceholder": "+1 555 123 4567",
+  "formServiceLabel": "What do you need?",
+  "formServicePlaceholder": "Select an option",
+  "formServices": [
+    { "value": "Landing Page", "label": "🚀 Landing Page" },
+    { "value": "Full Website", "label": "💼 Full Website" },
+    { "value": "Online Store", "label": "🛒 Online Store" },
+    { "value": "Redesign", "label": "🔄 Redesign of my current site" },
+    { "value": "Consulting", "label": "💬 Consulting / Not sure what I need" }
+  ],
+  "formMessageLabel": "Briefly describe your project",
+  "formMessagePlaceholder": "Example: I have a consulting firm and need a page to attract international clients...",
+  "formSubmit": "Send inquiry via WhatsApp",
+  "formNote": "✅ We respond in less than 1 hour | 📍 Remote service available worldwide",
+
+  "footerDesc": "Professional web development for businesses in Argentina and beyond. We create landing pages, corporate websites, and online stores that help businesses grow in the digital world.",
+  "footerNavTitle": "Navigation",
+  "footerServicesTitle": "Services",
+  "footerContactTitle": "Contact",
+  "footerAddress": "📍 Rosario, Santa Fe, Argentina",
+  "footerHours": "🕒 Mon–Fri 9:00–18:00",
+  "footerCopy": "© 2026 Binadevs - Web Development Argentina. All rights reserved."
+}

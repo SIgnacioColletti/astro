@@ -1,0 +1,76 @@
+---
+// src/components/Navbar.astro
+interface Props {
+  t: Record<string, any>;
+  lang: 'es' | 'en';
+}
+const { t, lang } = Astro.props;
+const otherLang = lang === 'es' ? 'en' : 'es';
+const otherLangUrl = lang === 'es' ? '/en' : '/';
+const otherLangLabel = lang === 'es' ? 'Switch to English' : 'Cambiar a Español';
+---
+<nav class="navbar" role="navigation" aria-label="Navegación principal">
+  <div class="nav-container">
+    <a href={lang === 'es' ? '/' : '/en'} class="logo">
+      <span class="logo-icon">&lt;/&gt;</span>
+      <span class="logo-text">Binadevs</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#servicios">{t.navServices}</a>
+      <a href="#proyectos">{t.navProjects}</a>
+      <a href="#proceso">{t.navProcess}</a>
+      <a href="#faq">{t.navFaq}</a>
+      <a href="#contacto" class="nav-cta">{t.navCta}</a>
+    </div>
+
+    <!-- Switcher de idioma -->
+    <div class="lang-switcher">
+      <a
+        href={otherLangUrl}
+        class="lang-btn"
+        aria-label={otherLangLabel}
+        title={otherLang.toUpperCase()}
+      >
+        {lang === 'es' ? (
+          <!-- Mostrar bandera US para cambiar a EN -->
+          <span class="lang-flag">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7410 3900" width="28" height="15" aria-hidden="true">
+              <rect width="7410" height="3900" fill="#B22234"/>
+              <rect y="300" width="7410" height="300" fill="#fff"/>
+              <rect y="900" width="7410" height="300" fill="#fff"/>
+              <rect y="1500" width="7410" height="300" fill="#fff"/>
+              <rect y="2100" width="7410" height="300" fill="#fff"/>
+              <rect y="2700" width="7410" height="300" fill="#fff"/>
+              <rect y="3300" width="7410" height="300" fill="#fff"/>
+              <rect width="2964" height="2100" fill="#3C3B6E"/>
+            </svg>
+          </span>
+          <span class="lang-label">EN</span>
+        ) : (
+          <!-- Mostrar bandera AR para cambiar a ES -->
+          <span class="lang-flag">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="28" height="19" aria-hidden="true">
+              <rect width="900" height="600" fill="#74ACDF"/>
+              <rect width="900" height="200" y="200" fill="#FFF"/>
+            </svg>
+          </span>
+          <span class="lang-label">ES</span>
+        )}
+      </a>
+    </div>
+
+    <button class="mobile-menu-btn" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu">
+  <a href="#servicios">{t.navServices}</a>
+  <a href="#proyectos">{t.navProjects}</a>
+  <a href="#proceso">{t.navProcess}</a>
+  <a href="#faq">{t.navFaq}</a>
+  <a href="#contacto">{t.navCta}</a>
+  <a href={otherLangUrl} class="lang-switch-mobile">{otherLang.toUpperCase()}</a>
+</div>

@@ -1,0 +1,34 @@
+---
+// src/components/Banner.astro
+interface Props {
+  t: Record<string, any>;
+}
+const { t } = Astro.props;
+---
+<div class="promo-banner" id="promoBanner">
+  <div class="promo-content">
+    <div class="promo-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+    </div>
+    <div class="promo-text">
+      <span class="promo-highlight">{t.promoHighlight}</span>
+      <span class="promo-message" set:html={t.promoMessage} />
+      <span class="promo-counter">
+        {t.promoCounter} <span id="remainingSlots">{t.promoSlots}</span> {t.promoPlaces}
+      </span>
+    </div>
+    <a href="#contacto" class="promo-cta">
+      {t.promoCta}
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M5 12h14M12 5l7 7-7 7" />
+      </svg>
+    </a>
+    <button class="promo-close" id="closeBanner" aria-label={t.promoCerrar}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+</div>

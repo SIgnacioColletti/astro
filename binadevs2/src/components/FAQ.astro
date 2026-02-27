@@ -1,0 +1,45 @@
+---
+// src/components/FAQ.astro
+interface Props {
+  t: Record<string, any>;
+}
+const { t } = Astro.props;
+
+// Dividir las FAQs en 2 columnas
+const half = Math.ceil(t.faqs.length / 2);
+const col1 = t.faqs.slice(0, half);
+const col2 = t.faqs.slice(half);
+---
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{t.faqTag}</span>
+      <h2 class="section-title">
+        {t.faqTitle} <span class="gradient-text">{t.faqTitleGradient}</span>
+      </h2>
+      <p class="section-desc">{t.faqDesc}</p>
+    </div>
+
+    <div class="faq-grid">
+      {[col1, col2].map((col) => (
+        <div class="faq-column">
+          {col.map((item: { q: string; a: string }) => (
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>{item.q}</span>
+                <div class="faq-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-content">{item.a}</div>
+              </div>
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

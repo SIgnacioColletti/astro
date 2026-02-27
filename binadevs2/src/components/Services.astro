@@ -1,0 +1,67 @@
+---
+// src/components/Services.astro
+interface Props {
+  t: Record<string, any>;
+}
+const { t } = Astro.props;
+
+const services = [
+  {
+    title:    t.service1Title,
+    sub:      t.service1Sub,
+    delivery: t.service1Delivery,
+    feats:    t.service1Feats,
+    ideal:    t.service1Ideal,
+    featured: false,
+    icon: `<path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>`,
+  },
+  {
+    title:    t.service2Title,
+    sub:      t.service2Sub,
+    delivery: t.service2Delivery,
+    feats:    t.service2Feats,
+    ideal:    t.service2Ideal,
+    featured: true,
+    icon: `<path d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>`,
+  },
+  {
+    title:    t.service3Title,
+    sub:      t.service3Sub,
+    delivery: t.service3Delivery,
+    feats:    t.service3Feats,
+    ideal:    t.service3Ideal,
+    featured: false,
+    icon: `<path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>`,
+  },
+];
+---
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{t.servicesTag}</span>
+      <h2 class="section-title">
+        {t.servicesTitle} <span class="gradient-text">{t.servicesTitleGradient}</span>
+      </h2>
+      <p class="section-desc">{t.servicesDesc}</p>
+    </div>
+
+    <div class="services-grid">
+      {services.map((s) => (
+        <div class={`service-card${s.featured ? ' service-card-featured' : ''}`}>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                 set:html={s.icon} />
+          </div>
+          <h3>{s.title}</h3>
+          <p class="service-subtitle">{s.sub}</p>
+          <p class="service-delivery">{s.delivery}</p>
+          <ul class="service-features">
+            {s.feats.map((f: string) => <li>{f}</li>)}
+          </ul>
+          <p class="ideal-for" set:html={s.ideal} />
+          <a href="#contacto" class="service-cta">{t.serviceCta}</a>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

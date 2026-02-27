@@ -1,0 +1,137 @@
+---
+// src/layouts/Layout.astro
+// Layout base compartido por todas las páginas
+
+interface Props {
+  lang: 'es' | 'en';
+  title: string;
+  description: string;
+  canonical: string;
+}
+
+const { lang, title, description, canonical } = Astro.props;
+const isEN = lang === 'en';
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-H0WHQ9Q4R0"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-H0WHQ9Q4R0');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="/images/fav.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/fav.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/fav.png" />
+
+  <!-- SEO -->
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="author" content="Ignacio Colletti - Binadevs" />
+  <link rel="canonical" href={canonical} />
+
+  <!-- Geo -->
+  <meta name="geo.region" content="AR-S" />
+  <meta name="geo.placename" content="Rosario, Santa Fe" />
+  <meta name="geo.position" content="-32.9442426;-60.6505388" />
+  <meta name="ICBM" content="-32.9442426, -60.6505388" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content="https://binadevs.com/images/og-image.jpg" />
+  <meta property="og:locale" content={isEN ? 'en_US' : 'es_AR'} />
+  <meta property="og:site_name" content="Binadevs" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content="https://binadevs.com/images/og-image.jpg" />
+
+  <!-- Hreflang para SEO bilingüe -->
+  <link rel="alternate" hreflang="es" href="https://binadevs.com/" />
+  <link rel="alternate" hreflang="en" href="https://binadevs.com/en" />
+  <link rel="alternate" hreflang="x-default" href="https://binadevs.com/" />
+
+  <meta name="theme-color" content="#1a1a1a" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Binadevs",
+    "url": "https://binadevs.com",
+    "telephone": "+54-341-324-5783",
+    "email": "binadevs25@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rosario",
+      "addressRegion": "Santa Fe",
+      "postalCode": "2000",
+      "addressCountry": "AR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "-32.9442426",
+      "longitude": "-60.6505388"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "50"
+    }
+  })} />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Preload LCP image -->
+  <link rel="preload" as="image" href="/images/saborautentico.png" fetchpriority="high" />
+
+  <!-- Fonts no bloqueantes -->
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@700&display=swap" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@700&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+  </noscript>
+
+  <!-- CSS crítico inline — evita render blocking en el first paint -->
+  <style>
+    *,::before,::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Outfit',sans-serif;background:#0a0a0a;color:#fff;overflow-x:hidden}
+    .navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1rem 2rem;transition:all .3s ease}
+    .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;padding:6rem 2rem 4rem}
+    .hero-title{font-size:clamp(2rem,5vw,4rem);font-weight:800;line-height:1.1;margin-bottom:1.5rem}
+    .gradient-text{background:linear-gradient(135deg,#6366f1,#8b5cf6,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.875rem 2rem;border-radius:.75rem;font-weight:600;text-decoration:none;transition:all .3s ease;cursor:pointer}
+    .btn-primary{background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff}
+    .promo-banner{background:linear-gradient(135deg,#1e1b4b,#312e81);padding:.75rem 1rem;text-align:center}
+  </style>
+
+  <!-- CSS completo no bloqueante -->
+  <link rel="preload" href="/styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="/styles.css" /></noscript>
+</head>
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <slot />
+
+  <script src="/scripts/main.js" defer></script>
+</body>
+</html>

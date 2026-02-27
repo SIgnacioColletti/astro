@@ -1,0 +1,49 @@
+---
+// src/components/Portfolio.astro
+interface Props {
+  t: Record<string, any>;
+}
+const { t } = Astro.props;
+---
+<section class="portfolio" id="proyectos">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">{t.portfolioTag}</span>
+      <h2 class="section-title">
+        {t.portfolioTitle} <span class="gradient-text">{t.portfolioTitleGradient}</span>
+      </h2>
+      <p>{t.portfolioDesc}</p>
+    </div>
+
+    <div class="portfolio-grid">
+      {t.projects.map((p: { img: string; alt: string; url: string; title: string; desc: string }, i: number) => (
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src={p.img}
+              alt={p.alt}
+              loading={i === 0 ? "eager" : "lazy"}
+              fetchpriority={i === 0 ? "high" : "auto"}
+              width="600"
+              height="400"
+            />
+            <div class="project-overlay">
+              <a href={p.url} class="project-link" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                {t.projViewBtn}
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>{p.title}</h3>
+            <p>{p.desc}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
